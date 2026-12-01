@@ -22,4 +22,4 @@ This project analyzes arena ticket sales data from 2025 to identify revenue tren
 
 ## AI Disclosure
 
-ChatGPT was used to assist with Python coding, debugging, data cleaning, analysis, chart creation, documentation, report writing, and presentation preparation.
+ChatGPT was used to assist with Python syntax, debugging, and understanding pandas and Matplotlib functions.
